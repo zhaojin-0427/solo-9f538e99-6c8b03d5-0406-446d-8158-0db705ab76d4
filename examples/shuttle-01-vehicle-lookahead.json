@@ -1,0 +1,20 @@
+{
+  "vehicle_id": "later-bus",
+  "boarding_point": "shuttle-point",
+  "stops": ["east-gate", "central", "south-station"],
+  "columns": [
+    {
+      "column_id": "inner-to-door-1",
+      "spaces": [
+        {"space_id": "U", "supported_specs": ["alpha", "gamma"]},
+        {"space_id": "W", "supported_specs": ["alpha", "beta"]}
+      ]
+    },
+    {
+      "column_id": "inner-to-door-2",
+      "spaces": [
+        {"space_id": "V", "supported_specs": ["alpha"]}
+      ]
+    }
+  ]
+}

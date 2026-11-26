@@ -1,0 +1,25 @@
+{
+  "vehicle_id": "race-bus",
+  "boarding_point": "shuttle-point",
+  "stops": ["east-gate", "central", "south-station"],
+  "columns": [
+    {
+      "column_id": "c1",
+      "spaces": [
+        {"space_id": "s1", "specs": ["alpha", "gamma"]},
+        {"space_id": "t1", "specs": ["alpha", "beta"]}
+      ]
+    },
+    {
+      "column_id": "c2",
+      "spaces": [
+        {"space_id": "s2", "specs": ["beta", "gamma"]}
+      ]
+    }
+  ],
+  "roster": [
+    {"session_id": "<guidance-session-A>", "wheelchair_spec": "alpha", "destination_stop": "central"},
+    {"session_id": "<guidance-session-B>", "wheelchair_spec": "beta", "destination_stop": "east-gate"},
+    {"session_id": "<guidance-session-C>", "wheelchair_spec": "gamma", "destination_stop": "south-station"}
+  ]
+}
